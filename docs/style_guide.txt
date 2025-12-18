@@ -1,0 +1,1 @@
+echo TONE: Professional, Crisp. > docs\style_guide.txt
